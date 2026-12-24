@@ -1,0 +1,205 @@
+﻿time_from_command_s,event
+0.0,Начало v4.8. Ступень 11. Помощь при спуске True. Раннее раскрытие False. Отделение боковых узлов False. Предел на орбите ×50
+0.0,MechJeb ведёт выведение на 200 км
+0.62,Текущая ступень 10. Масса 287434 кг
+56.0,Текущая ступень 9. Масса 111742 кг
+180.335,Текущая ступень 8. Масса 15201 кг
+233.457,"До передачи управления. h=70.55 км, Ap=200.13 км, vr=317.1 м/с, ступень=8, газ=0.0000, тяга=0.0 Н, масса=15187 кг, выведение=False, автоступени=False, узлов=0, манёвр=False"
+233.457,Команда убрать газ. Ожидание подтверждения от KSP
+235.517,"Отключение подтверждено. h=71.20 км, Ap=200.13 км, vr=317.4 м/с, ступень=8, газ=0.0000, тяга=0.0 Н, масса=15187 кг, выведение=False, автоступени=False, узлов=0, манёвр=False"
+235.517,Проверка отделения центрального блока
+237.617,"Команда ступени 7, масса до команды 15187 кг"
+237.617,Масса после отделения 14646 кг
+238.257,Текущая ступень 7. Масса 14646 кг
+239.817,Команда кругового разгона в апоцентре через 622.1 с
+889.869,"Орбита после разгона Pe 199.989 км, Ap 200.050 км"
+889.869,Узел торможения через 1794.3 с. Ожидание на орбите
+892.989,Ручное орбитальное ускорение. До узла 1791.2 с
+892.989,Скорость игры ×1.59814
+893.794,Скорость игры ×9.4458
+894.42,Скорость игры ×12.3887
+895.527,Скорость игры ×16.2886
+896.563,Скорость игры ×19.2314
+897.776,Скорость игры ×22.1743
+899.668,Скорость игры ×26.0981
+901.293,Скорость игры ×29.041
+903.094,Скорость игры ×31.9839
+906.489,Скорость игры ×36.8887
+909.556,Скорость игры ×40.7886
+912.062,Скорость игры ×43.7314
+914.745,Скорость игры ×46.6743
+918.596,Скорость игры ×50
+2264.596,Запрос снижения до ×10. До узла 418.6 с
+2268.548,Скорость игры ×47.5977
+2271.356,Скорость игры ×45.1953
+2274.02,Скорость игры ×42.793
+2277.347,Скорость игры ×39.5898
+2279.675,Скорость игры ×37.207
+2281.859,Скорость игры ×34.8047
+2284.548,Скорость игры ×31.6016
+2286.396,Скорость игры ×29.1992
+2288.1,Скорость игры ×26.7969
+2290.147,Скорость игры ×23.5938
+2291.515,Скорость игры ×21.1914
+2292.738,Скорость игры ×18.7891
+2294.146,Скорость игры ×15.6055
+2295.035,Скорость игры ×13.2031
+2295.779,Скорость игры ×10.8008
+2296.595,Скорость игры ×10
+2504.595,Отключаем ускорение перед манёвром
+2509.033,Подтверждена скорость ×1. До узла 175.2 с
+2509.033,До расчётного манёвра 175.2 с. Цель Pe 30 км
+2708.416,После торможения Pe 29.999 км
+2708.416,Пилот контролирует ориентацию. Отделение капсулы на снижении у 25 км
+3608.394,"Команда разделителю 4. Ступени 6, 5 и кресло не активируются"
+3608.914,Текущая ступень 4. Масса 1537 кг
+3610.454,Камера: повторно выбран аппарат капсулы
+3610.454,Капсула 1537 кг. Ожидание условий для парашютов
+3610.454,"Парашют 1. Высота раскрытия была 1000.0 м, сейчас 1000.0 м"
+3610.454,"Парашют 2. Высота раскрытия была 1000.0 м, сейчас 1000.0 м"
+3610.454,"Парашют 3. Высота раскрытия была 1000.0 м, сейчас 1000.0 м"
+3611.054,flying | над поверхностью 22775.3 м | vz -219.8 м/с | stowed / stowed / stowed
+3621.474,flying | над поверхностью 21678.3 м | vz -141.5 м/с | stowed / stowed / stowed
+3631.894,flying | над поверхностью 20308.1 м | vz -173.8 м/с | stowed / stowed / stowed
+3642.294,flying | над поверхностью 18454.6 м | vz -192.0 м/с | stowed / stowed / stowed
+3652.694,flying | над поверхностью 16478.1 м | vz -183.2 м/с | stowed / stowed / stowed
+3663.094,flying | над поверхностью 14684.1 м | vz -159.1 м/с | stowed / stowed / stowed
+3673.474,flying | над поверхностью 13150.5 м | vz -137.4 м/с | stowed / stowed / stowed
+3683.874,flying | над поверхностью 11817.3 м | vz -119.4 м/с | stowed / stowed / stowed
+3694.274,flying | над поверхностью 10650.2 м | vz -105.5 м/с | stowed / stowed / stowed
+3704.674,flying | над поверхностью 9610.6 м | vz -94.7 м/с | stowed / stowed / stowed
+3715.074,flying | над поверхностью 8677.9 м | vz -86.1 м/с | stowed / stowed / stowed
+3725.394,flying | над поверхностью 7835.7 м | vz -79.5 м/с | stowed / stowed / stowed
+3735.794,flying | над поверхностью 7046.1 м | vz -74.7 м/с | stowed / stowed / stowed
+3746.194,flying | над поверхностью 6301.7 м | vz -70.7 м/с | stowed / stowed / stowed
+3756.574,flying | над поверхностью 5597.2 м | vz -67.2 м/с | stowed / stowed / stowed
+3765.934,Парашют 1. Команда выпуска отправлена
+3765.934,Парашют 2. Команда выпуска отправлена
+3765.934,Парашют 3. Команда выпуска отправлена
+3765.934,Проверка фактического раскрытия
+3766.454,flying | над поверхностью 4957.1 м | vz -64.3 м/с | semi_deployed / semi_deployed / semi_deployed
+3776.854,flying | над поверхностью 4355.7 м | vz -55.4 м/с | semi_deployed / semi_deployed / semi_deployed
+3787.254,flying | над поверхностью 3789.2 м | vz -53.0 м/с | semi_deployed / semi_deployed / semi_deployed
+3797.654,flying | над поверхностью 3230.5 м | vz -52.8 м/с | semi_deployed / semi_deployed / semi_deployed
+3808.034,flying | над поверхностью 2699.2 м | vz -50.9 м/с | semi_deployed / semi_deployed / semi_deployed
+3818.454,flying | над поверхностью 2179.4 м | vz -49.1 м/с | semi_deployed / semi_deployed / semi_deployed
+3828.854,flying | над поверхностью 1678.5 м | vz -47.2 м/с | semi_deployed / semi_deployed / semi_deployed
+3839.254,flying | над поверхностью 1191.5 м | vz -46.1 м/с | semi_deployed / semi_deployed / semi_deployed
+3841.314,flying | над поверхностью 1097.8 м | vz -45.4 м/с | semi_deployed / semi_deployed / semi_deployed
+3843.394,flying | над поверхностью 1003.8 м | vz -45.5 м/с | semi_deployed / semi_deployed / semi_deployed
+3843.914,flying | над поверхностью 980.4 м | vz -45.4 м/с | deployed / deployed / deployed
+3843.914,Все три купола раскрыты. Запись до посадки
+3845.994,flying | над поверхностью 920.9 м | vz -8.5 м/с | deployed / deployed / deployed
+3848.074,flying | над поверхностью 912.2 м | vz -3.5 м/с | deployed / deployed / deployed
+3850.154,flying | над поверхностью 905.0 м | vz -3.4 м/с | deployed / deployed / deployed
+3852.214,flying | над поверхностью 897.8 м | vz -3.5 м/с | deployed / deployed / deployed
+3854.294,flying | над поверхностью 890.6 м | vz -3.5 м/с | deployed / deployed / deployed
+3856.374,flying | над поверхностью 883.4 м | vz -3.5 м/с | deployed / deployed / deployed
+3858.454,flying | над поверхностью 876.2 м | vz -3.5 м/с | deployed / deployed / deployed
+3860.534,flying | над поверхностью 868.9 м | vz -3.4 м/с | deployed / deployed / deployed
+3862.614,flying | над поверхностью 861.7 м | vz -3.5 м/с | deployed / deployed / deployed
+3864.694,flying | над поверхностью 854.5 м | vz -3.5 м/с | deployed / deployed / deployed
+3866.774,flying | над поверхностью 847.3 м | vz -3.4 м/с | deployed / deployed / deployed
+3868.854,flying | над поверхностью 840.1 м | vz -3.5 м/с | deployed / deployed / deployed
+3870.934,flying | над поверхностью 832.9 м | vz -3.5 м/с | deployed / deployed / deployed
+3872.994,flying | над поверхностью 825.7 м | vz -3.5 м/с | deployed / deployed / deployed
+3875.074,flying | над поверхностью 818.5 м | vz -3.5 м/с | deployed / deployed / deployed
+3877.154,flying | над поверхностью 811.3 м | vz -3.4 м/с | deployed / deployed / deployed
+3879.214,flying | над поверхностью 804.2 м | vz -3.5 м/с | deployed / deployed / deployed
+3881.294,flying | над поверхностью 797.0 м | vz -3.4 м/с | deployed / deployed / deployed
+3883.374,flying | над поверхностью 789.9 м | vz -3.5 м/с | deployed / deployed / deployed
+3885.454,flying | над поверхностью 782.6 м | vz -3.5 м/с | deployed / deployed / deployed
+3887.534,flying | над поверхностью 775.5 м | vz -3.5 м/с | deployed / deployed / deployed
+3889.614,flying | над поверхностью 768.3 м | vz -3.5 м/с | deployed / deployed / deployed
+3891.694,flying | над поверхностью 761.1 м | vz -3.4 м/с | deployed / deployed / deployed
+3893.774,flying | над поверхностью 754.0 м | vz -3.4 м/с | deployed / deployed / deployed
+3895.854,flying | над поверхностью 746.8 м | vz -3.5 м/с | deployed / deployed / deployed
+3897.934,flying | над поверхностью 739.6 м | vz -3.4 м/с | deployed / deployed / deployed
+3900.014,flying | над поверхностью 732.4 м | vz -3.4 м/с | deployed / deployed / deployed
+3902.094,flying | над поверхностью 725.3 м | vz -3.4 м/с | deployed / deployed / deployed
+3904.174,flying | над поверхностью 718.2 м | vz -3.4 м/с | deployed / deployed / deployed
+3906.254,flying | над поверхностью 711.0 м | vz -3.4 м/с | deployed / deployed / deployed
+3908.334,flying | над поверхностью 703.9 м | vz -3.4 м/с | deployed / deployed / deployed
+3910.414,flying | над поверхностью 696.7 м | vz -3.5 м/с | deployed / deployed / deployed
+3912.494,flying | над поверхностью 689.6 м | vz -3.5 м/с | deployed / deployed / deployed
+3914.574,flying | над поверхностью 682.4 м | vz -3.4 м/с | deployed / deployed / deployed
+3916.654,flying | над поверхностью 675.3 м | vz -3.4 м/с | deployed / deployed / deployed
+3918.734,flying | над поверхностью 668.2 м | vz -3.4 м/с | deployed / deployed / deployed
+3920.814,flying | над поверхностью 661.0 м | vz -3.4 м/с | deployed / deployed / deployed
+3922.894,flying | над поверхностью 653.9 м | vz -3.4 м/с | deployed / deployed / deployed
+3924.974,flying | над поверхностью 646.8 м | vz -3.4 м/с | deployed / deployed / deployed
+3927.054,flying | над поверхностью 639.7 м | vz -3.4 м/с | deployed / deployed / deployed
+3929.134,flying | над поверхностью 632.5 м | vz -3.4 м/с | deployed / deployed / deployed
+3931.376,flying | над поверхностью 624.7 м | vz -3.4 м/с | deployed / deployed / deployed
+3934.096,flying | над поверхностью 615.4 м | vz -3.4 м/с | deployed / deployed / deployed
+3936.736,flying | над поверхностью 606.4 м | vz -3.4 м/с | deployed / deployed / deployed
+3939.376,flying | над поверхностью 597.3 м | vz -3.4 м/с | deployed / deployed / deployed
+3942.096,flying | над поверхностью 588.0 м | vz -3.4 м/с | deployed / deployed / deployed
+3944.736,flying | над поверхностью 579.1 м | vz -3.4 м/с | deployed / deployed / deployed
+3947.376,flying | над поверхностью 570.1 м | vz -3.4 м/с | deployed / deployed / deployed
+3950.096,flying | над поверхностью 560.8 м | vz -3.4 м/с | deployed / deployed / deployed
+3952.736,flying | над поверхностью 551.8 м | vz -3.4 м/с | deployed / deployed / deployed
+3955.376,flying | над поверхностью 542.8 м | vz -3.4 м/с | deployed / deployed / deployed
+3958.096,flying | над поверхностью 533.5 м | vz -3.4 м/с | deployed / deployed / deployed
+3960.736,flying | над поверхностью 524.6 м | vz -3.4 м/с | deployed / deployed / deployed
+3963.376,flying | над поверхностью 515.6 м | vz -3.4 м/с | deployed / deployed / deployed
+3966.096,flying | над поверхностью 506.4 м | vz -3.4 м/с | deployed / deployed / deployed
+3968.736,flying | над поверхностью 497.4 м | vz -3.4 м/с | deployed / deployed / deployed
+3971.376,flying | над поверхностью 488.5 м | vz -3.4 м/с | deployed / deployed / deployed
+3974.096,flying | над поверхностью 479.2 м | vz -3.4 м/с | deployed / deployed / deployed
+3976.736,flying | над поверхностью 470.3 м | vz -3.4 м/с | deployed / deployed / deployed
+3979.376,flying | над поверхностью 461.3 м | vz -3.4 м/с | deployed / deployed / deployed
+3982.096,flying | над поверхностью 452.2 м | vz -3.4 м/с | deployed / deployed / deployed
+3984.736,flying | над поверхностью 443.2 м | vz -3.4 м/с | deployed / deployed / deployed
+3987.376,flying | над поверхностью 434.3 м | vz -3.3 м/с | deployed / deployed / deployed
+3990.096,flying | над поверхностью 425.1 м | vz -3.4 м/с | deployed / deployed / deployed
+3992.736,flying | над поверхностью 416.2 м | vz -3.4 м/с | deployed / deployed / deployed
+3995.376,flying | над поверхностью 407.2 м | vz -3.4 м/с | deployed / deployed / deployed
+3998.096,flying | над поверхностью 398.1 м | vz -3.4 м/с | deployed / deployed / deployed
+4000.736,flying | над поверхностью 389.2 м | vz -3.4 м/с | deployed / deployed / deployed
+4003.376,flying | над поверхностью 380.3 м | vz -3.3 м/с | deployed / deployed / deployed
+4006.096,flying | над поверхностью 371.1 м | vz -3.4 м/с | deployed / deployed / deployed
+4008.736,flying | над поверхностью 362.2 м | vz -3.4 м/с | deployed / deployed / deployed
+4011.376,flying | над поверхностью 353.3 м | vz -3.4 м/с | deployed / deployed / deployed
+4014.096,flying | над поверхностью 344.2 м | vz -3.4 м/с | deployed / deployed / deployed
+4016.736,flying | над поверхностью 335.3 м | vz -3.3 м/с | deployed / deployed / deployed
+4019.376,flying | над поверхностью 326.4 м | vz -3.4 м/с | deployed / deployed / deployed
+4022.096,flying | над поверхностью 317.3 м | vz -3.3 м/с | deployed / deployed / deployed
+4024.736,flying | над поверхностью 308.4 м | vz -3.3 м/с | deployed / deployed / deployed
+4027.376,flying | над поверхностью 299.6 м | vz -3.3 м/с | deployed / deployed / deployed
+4030.096,flying | над поверхностью 290.4 м | vz -3.3 м/с | deployed / deployed / deployed
+4032.736,flying | над поверхностью 281.6 м | vz -3.4 м/с | deployed / deployed / deployed
+4035.376,flying | над поверхностью 272.8 м | vz -3.3 м/с | deployed / deployed / deployed
+4038.096,flying | над поверхностью 263.7 м | vz -3.3 м/с | deployed / deployed / deployed
+4040.736,flying | над поверхностью 254.8 м | vz -3.3 м/с | deployed / deployed / deployed
+4043.376,flying | над поверхностью 246.0 м | vz -3.4 м/с | deployed / deployed / deployed
+4046.096,flying | над поверхностью 236.9 м | vz -3.4 м/с | deployed / deployed / deployed
+4048.736,flying | над поверхностью 228.1 м | vz -3.4 м/с | deployed / deployed / deployed
+4051.376,flying | над поверхностью 219.3 м | vz -3.3 м/с | deployed / deployed / deployed
+4054.096,flying | над поверхностью 210.2 м | vz -3.3 м/с | deployed / deployed / deployed
+4056.736,flying | над поверхностью 201.4 м | vz -3.3 м/с | deployed / deployed / deployed
+4059.376,flying | над поверхностью 192.6 м | vz -3.3 м/с | deployed / deployed / deployed
+4062.096,flying | над поверхностью 183.5 м | vz -3.3 м/с | deployed / deployed / deployed
+4064.736,flying | над поверхностью 174.8 м | vz -3.3 м/с | deployed / deployed / deployed
+4067.376,flying | над поверхностью 166.0 м | vz -3.4 м/с | deployed / deployed / deployed
+4070.096,flying | над поверхностью 156.9 м | vz -3.3 м/с | deployed / deployed / deployed
+4072.736,flying | над поверхностью 148.1 м | vz -3.3 м/с | deployed / deployed / deployed
+4075.376,flying | над поверхностью 139.4 м | vz -3.4 м/с | deployed / deployed / deployed
+4078.096,flying | над поверхностью 130.3 м | vz -3.3 м/с | deployed / deployed / deployed
+4080.736,flying | над поверхностью 121.6 м | vz -3.3 м/с | deployed / deployed / deployed
+4083.376,flying | над поверхностью 112.8 м | vz -3.3 м/с | deployed / deployed / deployed
+4086.096,flying | над поверхностью 103.8 м | vz -3.3 м/с | deployed / deployed / deployed
+4088.736,flying | над поверхностью 95.1 м | vz -3.3 м/с | deployed / deployed / deployed
+4091.376,flying | над поверхностью 86.3 м | vz -3.3 м/с | deployed / deployed / deployed
+4094.096,flying | над поверхностью 77.3 м | vz -3.3 м/с | deployed / deployed / deployed
+4096.736,flying | над поверхностью 68.6 м | vz -3.3 м/с | deployed / deployed / deployed
+4099.376,flying | над поверхностью 59.9 м | vz -3.2 м/с | deployed / deployed / deployed
+4102.096,flying | над поверхностью 50.9 м | vz -3.3 м/с | deployed / deployed / deployed
+4104.736,flying | над поверхностью 42.1 м | vz -3.3 м/с | deployed / deployed / deployed
+4107.376,flying | над поверхностью 33.4 м | vz -3.3 м/с | deployed / deployed / deployed
+4110.096,flying | над поверхностью 24.5 м | vz -3.3 м/с | deployed / deployed / deployed
+4112.736,flying | над поверхностью 15.7 м | vz -3.3 м/с | deployed / deployed / deployed
+4115.376,flying | над поверхностью 7.0 м | vz -3.3 м/с | deployed / deployed / deployed
+4117.376,landed | над поверхностью 1.4 м | vz -0.0 м/с | deployed / deployed / deployed
+4120.096,landed | над поверхностью 1.1 м | vz -0.4 м/с | deployed / deployed / deployed
+4120.976,R Vostok 1 с AR202 на суше (landed) не менее 3 с. Масса 1537 кг. Число членов экипажа 0. Проверьте целостность в F3

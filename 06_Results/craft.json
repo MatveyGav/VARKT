@@ -1,0 +1,55 @@
+{
+  "name": "R Vostok 1",
+  "count": 288,
+  "boosters": 4,
+  "parachutes": 4,
+  "opening_m": 1000.0,
+  "side": {
+    "parts": 88,
+    "engines": {
+      "liquidEngine": 16,
+      "radialLiquidEngine1-2": 8
+    },
+    "locked_kg": 16000.0,
+    "available_kg": 88000.0,
+    "fuel_kg": 104000.0,
+    "liquid_units": 9360.0,
+    "oxidizer_units": 11440.0
+  },
+  "core": {
+    "parts": 43,
+    "engines": {
+      "liquidEngine": 4,
+      "radialLiquidEngine1-2": 4
+    },
+    "locked_kg": 20000.0,
+    "available_kg": 80000.0,
+    "fuel_kg": 100000.0,
+    "liquid_units": 9000.0,
+    "oxidizer_units": 11000.0
+  },
+  "upper": {
+    "parts": 157,
+    "engines": {
+      "liquidEngine3.v2": 1
+    },
+    "locked_kg": 0,
+    "available_kg": 8500.0,
+    "fuel_kg": 8500.0,
+    "liquid_units": 765.0,
+    "oxidizer_units": 935.0
+  },
+  "total": {
+    "parts": 288,
+    "engines": {
+      "liquidEngine": 20,
+      "radialLiquidEngine1-2": 12,
+      "liquidEngine3.v2": 1
+    },
+    "locked_kg": 36000.0,
+    "available_kg": 176500.0,
+    "fuel_kg": 212500.0,
+    "liquid_units": 19125.0,
+    "oxidizer_units": 23375.0
+  }
+}
