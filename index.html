@@ -7,12 +7,16 @@
   <style>
     html, body { margin: 0; height: 100%; }
     body { display: flex; flex-direction: column; font-family: sans-serif; }
-    a { padding: 10px; text-align: center; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 10px; }
+    nav a { padding: 10px 16px; border-radius: 8px; background: #1f6feb; color: #fff; text-decoration: none; }
     iframe { flex: 1; width: 100%; border: 0; }
   </style>
 </head>
 <body>
-  <a href="02_Presentation/Vostok.pdf">Открыть презентацию на весь экран</a>
+  <nav>
+    <a href="02_Presentation/Vostok.pdf">Открыть на весь экран</a>
+    <a href="02_Presentation/Vostok.pptx" download>Скачать PPTX</a>
+  </nav>
   <iframe src="02_Presentation/Vostok.pdf" title="Восток"></iframe>
 </body>
 </html>
